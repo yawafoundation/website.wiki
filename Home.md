@@ -1,5 +1,3 @@
-# Website content structure
-
 ## About us
 
 - [About YAWA](./About-YAWA)
