@@ -11,6 +11,12 @@
 - Mission and Strategy
 - Project overview
 
+## Blog
+
+- General announcements
+- Latest projects
+- Latest events
+
 ## Become a Member
 
 - Membership form
