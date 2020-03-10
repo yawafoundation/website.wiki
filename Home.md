@@ -1,6 +1,6 @@
-Here are the proposed website content structure.
+Here is the proposed website content structure.
 
-The content in the **About Us** sections was taken from the old 2000's YAWA website and is outdated, only used as a starting point and need to be edited.
+The content in the **About Us** section is taken from the old 2000's YAWA website and is outdated, only used as a starting point and need to be edited.
 
 ## About us
 
