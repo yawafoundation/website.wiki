@@ -1,13 +1,9 @@
 ## About us
 
 - [About YAWA](./About-YAWA)
+- Our Work
 - Board of Trustees
 - Project Management Team
-
-## Our Work
-
-- Mission and Strategy
-- Project overview
 
 ## Blog
 
