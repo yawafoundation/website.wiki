@@ -24,3 +24,8 @@
 ## Become a Sponsor
 
 - Contribution form
+
+## Contact us
+
+- Contact info
+- Contact form
