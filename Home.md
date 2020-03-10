@@ -1,7 +1,7 @@
 ## About us
 
 - [About YAWA](./About-YAWA)
-- Our Work
+- [Our Work](./Our-Work)
 - Board of Trustees
 - Project Management Team
 
