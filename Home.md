@@ -2,7 +2,7 @@
 
 ## About us
 
-- About YAWA
+- [About YAWA](./About-YAWA)
 - Board of Trustees
 - Project Management Team
 
