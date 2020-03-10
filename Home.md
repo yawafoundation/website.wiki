@@ -2,7 +2,7 @@
 
 ## About us
 
-- History
+- About YAWA
 - Board of Trustees
 - Project Management Team
 
