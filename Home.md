@@ -2,7 +2,7 @@
 
 - [About YAWA](./About-YAWA)
 - [Our Work](./Our-Work)
-- Board of Trustees
+- [Board of Trustees](./Board-of-Trustees)
 - Project Management Team
 
 ## Blog
